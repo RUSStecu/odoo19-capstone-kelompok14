@@ -1,0 +1,11 @@
+postgresql/
+etc/odoo-server.log*
+etc/addons/
+etc/sessions/
+etc/filestore/
+etc/odoo.conf
+.env
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
